@@ -1,0 +1,25 @@
+{
+  "name": "wasl",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "test:match": "node --experimental-strip-types scripts/scenarios.ts",
+    "eval": "node --experimental-strip-types --no-warnings scripts/eval.ts -v",
+    "holdout": "node --experimental-strip-types --no-warnings scripts/holdout.ts"
+  },
+  "dependencies": {
+    "@fontsource/tajawal": "^5.2.6",
+    "next": "^15.5.29",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.18.0",
+    "@types/react": "^19.2.2",
+    "typescript": "^5.9.3"
+  },
+  "type": "module"
+}
